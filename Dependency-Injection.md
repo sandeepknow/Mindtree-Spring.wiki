@@ -37,9 +37,7 @@
 
 *     It takes the responsibility of object creation & entire life-cycle.
 *     It creates both dependent class objects & dependency class objects.
-
 *     It wires/develops the responsibility of correcting objects/beans of different classes.
-
 *     ApplicationContext - Using this interface, application can request spring framework to create objects.
 *     AnnotationConfigApplicationContext - Implementation class
 *     Beans by default are singleton.@Scope can be used to make them prototype
@@ -55,16 +53,16 @@
 *     The main purpose of application context is to provide configuration to the spring application.
 
 *     There are many implementation of this interface
-*         AbstractApplicationContext
-*         FileSystemXmlApplicationContext
-*         AnnotationConfigApplicationContex
-*         XmlWebApplicationContext
+* *        AbstractApplicationContext
+* *        FileSystemXmlApplicationContext
+* *        AnnotationConfigApplicationContex
+* *        XmlWebApplicationContext
 
 *     For e.g. AnnotationConfigApplicationContex takes class name as an input. This class provides mechanism to build beans.
-*         When we run the application, spring take's the argument class of AnnotationConfigApplicationContex.
-*         @Configuration tells spring framework that this class will contain functions that is capable of creating beans.
-*         @Bean tells spring that the function following it should be executed to create beans in the startup.
-*         The beans will be floating in the Spring Container.
+* *        When we run the application, spring take's the argument class of AnnotationConfigApplicationContex.
+* *        @Configuration tells spring framework that this class will contain functions that is capable of creating beans.
+* *        @Bean tells spring that the function following it should be executed to create beans in the startup.
+* *        The beans will be floating in the Spring Container.
 
 ##Type of Beans
 
