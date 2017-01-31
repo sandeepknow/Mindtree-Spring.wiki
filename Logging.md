@@ -39,7 +39,7 @@ log4j.appender.file.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:
 
 ##Differences between log4j & log4j2
 
-##Significant differences in reliability & performances
+Significant differences in reliability & performances
 
   *  http://logging.apache.org/log4j/2.x/performance.html
   *  http://logging.apache.org/log4j/2.x/manual/configuration.html
