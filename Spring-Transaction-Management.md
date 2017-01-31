@@ -30,39 +30,39 @@ Two common choices of Tx. Mgmt. - Global Tx. & Local Tx.
 
 ###Local vs Global Transactions
 
-    Local transactions are specific to single transaction resource.
+  *  Local transactions are specific to single transaction resource.
 
-    Local Transaction is useful in centralized computing environment, where application components & resources are located in single site & transaction manager involves a local data manager ( everything is in single machine ).
+  *  Local Transaction is useful in centralized computing environment, where application components & resources are located in single site & transaction manager involves a local data manager ( everything is in single machine ).
 
-    Global transactions can span across multiple transaction resources like distributed system.
-    A global transaction is executed across distributed multiple systems.
+  *  Global transactions can span across multiple transaction resources like distributed system.
+  *  A global transaction is executed across distributed multiple systems.
     It's much more complex.
 
 ###Programmatic & declarative transaction
 
-    Programmatic - Manage Tx using flexible programs
-    Declarative - Separates Tx from business code, no coding involved. Just declaration.
-    Declative is preferred as it can be controller with AOP.
+ *   Programmatic - Manage Tx using flexible programs
+ *   Declarative - Separates Tx from business code, no coding involved. Just declaration.
+ *   Declative is preferred as it can be controller with AOP.
 
 ##Code Understanding of Spring Transaction
 
-    Transaction Strategy defined in org.springframework.transaction.PlatformTransactionmanager interface. This is primary service provider interface (SPI) Functions in this - getTransaction(TransactionDefination), commit, rollback.
-    Any bean which wants to manage tx. can implement this interface. Spring Framework IoC container contains all beans.
-    getTransaction - returns TransactionStatus object. Can be a new Tx or existing one.
-    TransactionDefination - Isolation : How isolated this tx. is from other tx. - Propagation : Usually, all code executed in tx. scope will return in tx. Suspend existing tx and new tx. can be created. - Timeout: How long the tx. can be carried out - Read-only status : Tx. code on reads data & doesn't modify anything.
+ *  Transaction Strategy defined in org.springframework.transaction.PlatformTransactionmanager interface. This is primary service provider interface (SPI) Functions in this - getTransaction(TransactionDefination), commit, rollback.
+ *   Any bean which wants to manage tx. can implement this interface. Spring Framework IoC container contains all beans.
+ *   getTransaction - returns TransactionStatus object. Can be a new Tx or existing one.
+ *   TransactionDefination - Isolation : How isolated this tx. is from other tx. - Propagation : Usually, all code executed in tx. scope will return in tx. Suspend existing tx and new tx. can be created. - Timeout: How long the tx. can be carried out - Read-only status : Tx. code on reads data & doesn't modify anything.
 
 ##Synchronizing resources with transactions
 
-    To synchronize transaction, you need transactional managers - for JDBC DataSource, DataSourceTransactionalManager. For Hibernate Sessionfactory, it would be HibernateTransactionManager
+  *  To synchronize transaction, you need transactional managers - for JDBC DataSource, DataSourceTransactionalManager. For Hibernate Sessionfactory, it would be HibernateTransactionManager
 
 ##Declarative transaction management
 
-    Least impact in application code, thus non-invasive.
+  *  Least impact in application code, thus non-invasive.
 
 ###Example Explanation
 
-    Database details - name more than 5 characters not allowed
-    AppRunner - CommandLineRunner
+  *  Database details - name more than 5 characters not allowed
+  *  AppRunner - CommandLineRunner
 
 ###Dependencies
 
@@ -79,5 +79,5 @@ Two common choices of Tx. Mgmt. - Global Tx. & Local Tx.
 
 ###Explanation of sample application
 
-    Create a database with a constraint - ( fname not more than 5 chars )
-    Implement run function in CommandLineRunner & annotate with @Component.
+  *  Create a database with a constraint - ( fname not more than 5 chars )
+  *  Implement run function in CommandLineRunner & annotate with @Component.
