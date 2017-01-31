@@ -26,13 +26,10 @@ This function will be executed after every test case of class
 #MethodSorters
 
 *     JUnit will by default use a deterministic, but not predictable, order (MethodSorters.DEFAULT). To change the test execution order simply annotate your test class using @FixMethodOrder and specify one of the available MethodSorters:
-
 *     @FixMethodOrder(MethodSorters.JVM): Leaves the test methods in the order returned by the JVM. This order may vary from run to run.
-
 *     @FixMethodOrder(MethodSorters.NAME_ASCENDING): Sorts the test methods by method name, in lexicographic order.
 
 #Note:
-
 *     BeforeClass,AfterClass function gets executed once for each class.
 *     Before,After function gets executed once for each function
 *     In the test case class, we create object of test-intended class
@@ -45,10 +42,10 @@ This function will be executed after every test case of class
 *     You have collections of parameters defined & parameters should be annotated with @Parameters
 *     Number of objects that get created for this case is same as number of elements in collection
 *     The test case will be executed as many number of times collection elements are there
-*     Creates separate objects for each parameters so, information propagation won't happen between test cases.
+*     Creates separate objects for each parameters so, information propagation won't happen between test cases
 
 #RunWith
 
 When a class is annotated with RunWith or extends a class with @RunWith, JUnit will invoke associated class to run test cases.
-#Categorized Test Cases
-#SuitTest Cases
+##Categorized Test Cases
+##SuitTest Cases
