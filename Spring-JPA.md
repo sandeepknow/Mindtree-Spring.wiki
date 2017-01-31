@@ -1,4 +1,4 @@
-#Introduction
+##Introduction
 
 The Java Persistence API is a Java specification for accessing, persisting, & managing data between Java Objects/Classes and relational database.Defined as a part of EJB 3.0. JPA is considered the standard industry approach for ORM like Hibernate, Spring Data etc.
 
@@ -8,5 +8,5 @@ The Java Persistence API is a Java specification for accessing, persisting, & ma
   *  JPA needs database to persist data.
 
 <dependencies> <dependency> <groupId>org.springframework.boot</groupId> <artifactId>spring-boot-starter-data-jpa</artifactId> </dependency> <dependency> <groupId>com.h2database</groupId> <artifactId>h2</artifactId> </dependency> <dependency> <groupId>org.springframework.boot</groupId> <artifactId>spring-boot-starter-test</artifactId> <scope>test</scope> </dependency> </dependencies>
-##Code
-###CrudRepository
+###Code
+####CrudRepository
