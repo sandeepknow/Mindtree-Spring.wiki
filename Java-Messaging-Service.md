@@ -39,11 +39,11 @@ JMS is an API that provides the facility to create, send & read messages. It pro
 ##Steps
 ###Application.java
 
-    @EnableJMS on the Application class. Because of
+ *   @EnableJMS on the Application class. Because of
     Bean creations
-        Endpoint Listener Container creation.
-        Converting Text to JSon. This bean serializes object to JSON.
+    *    Endpoint Listener Container creation.
+    *    Converting Text to JSon. This bean serializes object to JSON.
 
 ###Receiver.java
 
-    Functions are annotated with @JmsListener. It contains destination name & messaging end-point.
+ *   Functions are annotated with @JmsListener. It contains destination name & messaging end-point.
