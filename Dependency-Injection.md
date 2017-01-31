@@ -49,18 +49,18 @@
 <dependency> <groupId>org.springframework</groupId> <artifactId>spring-context</artifactId> <version>4.3.1.RELEASE</version> </dependency>
 ##ApplicationContext
 
-*     This is an interface provided by Spring Framework.
-*     The main purpose of application context is to provide configuration to the spring application.
+ *     This is an interface provided by Spring Framework.
+ *     The main purpose of application context is to provide configuration to the spring application.
 
-*     There are many implementation of this interface
-* *        AbstractApplicationContext
-* *        FileSystemXmlApplicationContext
-* *        AnnotationConfigApplicationContex
-* *        XmlWebApplicationContext
+ *     There are many implementation of this interface
+    *        AbstractApplicationContext
+    *        FileSystemXmlApplicationContext
+    *        AnnotationConfigApplicationContex
+    *        XmlWebApplicationContext
 
-*     For e.g. AnnotationConfigApplicationContex takes class name as an input. This class provides mechanism to build beans.
-* *        When we run the application, spring take's the argument class of AnnotationConfigApplicationContex.
-* *        @Configuration tells spring framework that this class will contain functions that is capable of creating beans.
+ *     For e.g. AnnotationConfigApplicationContex takes class name as an input. This class provides mechanism to build beans.
+    *        When we run the application, spring take's the argument class of AnnotationConfigApplicationContex.
+    *        @Configuration tells spring framework that this class will contain functions that is capable of creating beans.
 * *        @Bean tells spring that the function following it should be executed to create beans in the startup.
 * *        The beans will be floating in the Spring Container.
 
