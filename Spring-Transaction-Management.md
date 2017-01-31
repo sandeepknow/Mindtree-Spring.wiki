@@ -66,16 +66,16 @@ Two common choices of Tx. Mgmt. - Global Tx. & Local Tx.
 
 ###Dependencies
 
-``<dependency>
+`<dependency>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-jdbc</artifactId>
-</dependency>
-
-<dependency>
+</dependency>`
+`<dependency>
         <groupId>com.h2database</groupId>
         <artifactId>h2</artifactId>
         <scope>runtime</scope>
 </dependency>`
+
 
 ###Explanation of sample application
 
