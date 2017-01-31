@@ -31,9 +31,9 @@ Advices are actions taken for a particular join point. In terms of programming, 
 
 Pointcut are expressions that is matched with join points to determine whether advice needs to be executed or not. Pointcut uses different kinds of expressions that are matched with the join points and Spring framework uses the AspectJ pointcut expression language.
 
-    *within - Scope can be anything like class, package etc. @AfterThrowing("within(com.skillspeed.spring.model.Employee)") - Whenever something within Employee class gets executed & throws exception, the corresponding advice gets executed.
+  *    within - Scope can be anything like class, package etc. @AfterThrowing("within(com.skillspeed.spring.model.Employee)") - Whenever something within Employee class gets executed & throws exception, the corresponding advice gets executed.
 
-    *execution - function call @After("execution(* com.skillspeed.spring.service..get())") - Whenever there is a function call & pointcut matches, the corresponding advice gets executed.
+  *    execution - function call @After("execution(* com.skillspeed.spring.service..get())") - Whenever there is a function call & pointcut matches, the corresponding advice gets executed.
 
 ##Target Object
 
@@ -47,18 +47,18 @@ It is the process of linking aspects with other objects to create the advised pr
 ###AOP Advice Types
 
 Based on the execution strategy of advices, they are of following types.
-@Before Advice:
+###@Before Advice:
 
 These advices runs before the execution of join point methods. We can use @Before annotation to mark an advice type as Before advice.
-@After (finally) Advice:
+###@After (finally) Advice:
 
 An advice that gets executed after the join point method finishes executing, whether normally or by throwing an exception. We can create after advice using @After annotation.
-@After Returning Advice:
+###@After Returning Advice:
 
 Sometimes we want advice methods to execute only if the join point method executes normally. We can use @AfterReturning annotation to mark a method as after returning advice.
-@After Throwing Advice:
+###@After Throwing Advice:
 
 This advice gets executed only when join point method throws exception, we can use it to rollback the transaction declaratively. We use @AfterThrowing annotation for this type of advice.
-@Around Advice:
+###@Around Advice:
 
 This is the most important and powerful advice. This advice surrounds the join point method and we can also choose whether to execute the join point method or not. We can write advice code that gets executed before and after the execution of the join point method. It is the responsibility of around advice to invoke the join point method and return values if the method is returning something. We use @Around annotation to create around advice methods.
