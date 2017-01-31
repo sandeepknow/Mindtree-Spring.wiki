@@ -1,4 +1,4 @@
-###Annotations
+# Annotations
 ###Types of Annotations
 
   *  Marker Annotation - No arguments in annotation
@@ -26,7 +26,7 @@ i.         CLASS - Annotations are to be recorded in the class file by the compi
 ii.         RUNTIME - Annotations are to be recorded in the class file by the compiler and retained by the VM at run time, so they may be read reflectively.
 iii.         SOURCE - Annotations are to be discarded by the compiler. Won't appear in decompiled class.
 
-###Important Functions
+#  Important Functions
 ##getAnnotations(AnnotationName.class)
 
 Checks if the class/function have the annotation 'AnnotationName', if present returns an annotation object. Use it on class to get class annotation & on method to get method annotation. Can work on .class & .getMethod
